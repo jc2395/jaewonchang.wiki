@@ -1,0 +1,2 @@
+Welcome to the jaewonchang wiki!
+https://cloud.githubusercontent.com/assets/11154447/7333889/25f1adee-eb4d-11e4-8409-2ce4c1a603ec.jpeg
